@@ -10,6 +10,6 @@ export default defineConfig({
   dts: false,
   minify: false,
   deps: {
-    skipNodeModulesBundle: true,
+    neverBundle: true,
   },
 });
